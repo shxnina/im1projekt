@@ -1,4 +1,26 @@
-.topnav {
+@import "resets.css";
+@import "fonts.css";
 
+:root {
 
+    font-size: px;
+
+    /*farben*/
+    --bg-color: #F5F5F8;
+    --text-color: #1E1E1E;
+    --text-color-contrast: #EAEAEA;
+    --primary: #8DA6FF;
+    --secondary: #ff709d;
+    --accent: #0fb082;
+    --contrast: #0D1117;
+    --surface: #EDEDF0;
+
+    /*abstände*/
+    --ga-large: 2rem;
+    --ga-medium: 1rem;
+    --ga-small: 0.5rem;
+
+    /*schriften*/
+    --f-title: 300 4rem/120% 'BitcountGrid', sans-serif;
+    --f-logo: 500 2.5rem/150% 'BitcountGrid', sans-serif;
 }

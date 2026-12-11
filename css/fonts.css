@@ -1,2 +1,9 @@
-@import 
-@import url('https://fonts.google.com/specimen/VT323?preview.script=Latn');
+@font-face {
+    font-family: "Average Sans";
+    src: url("../fonts/AverageSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "VT323";
+    src: url("../fonts/VT323-Regular.ttf") format("truetype");
+}

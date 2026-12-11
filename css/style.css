@@ -3,24 +3,59 @@
 
 :root {
 
-    font-size: px;
+    font-size: 16px;
 
-    /*farben*/
-    --bg-color: #F5F5F8;
-    --text-color: #1E1E1E;
-    --text-color-contrast: #EAEAEA;
-    --primary: #8DA6FF;
-    --secondary: #ff709d;
-    --accent: #0fb082;
-    --contrast: #0D1117;
-    --surface: #EDEDF0;
+    /*farben light mode (default)*/
+    --primary: #F3F6FF;
+    --bg-color-light: #F3F6FF;
+    --bg-color-dark: #1D699D;
+    --text-color-1: #060F4D;
+    --text-color-2: #000000;
+    --dropdown: #F9EEFF;
+    --surface: #FFFFFF;
 
     /*abstände*/
-    --ga-large: 2rem;
-    --ga-medium: 1rem;
-    --ga-small: 0.5rem;
+    --space-title-text: 36px;
+    --space-elements: 58px;
 
     /*schriften*/
-    --f-title: 300 4rem/120% 'BitcountGrid', sans-serif;
-    --f-logo: 500 2.5rem/150% 'BitcountGrid', sans-serif;
+    --f-heading: "VT323", monospace;
+    --f-paragraph: "Average Sans", sans-serif;
+
+}
+h1, h2, h3, h4, h5 {
+    font-family: var(--f-heading); /* gemeinsame Schriftart */
+}
+
+p {
+    font-family: var(--f-paragraph);
+    font-size: 24px;
+
+}
+h1 { font-size: 150px; } /* individuelle Schriftgrösse */
+h2 { font-size: 96px; }
+h3 { font-size: 55px; }
+h4 { font-size: 48px; }
+h5 { font-size: 36px; }
+h1, h2, h3, h4, h5 {
+    color: var(--text-color-1);
+}
+
+[data-theme="dark"] {
+    --primary: #F3F6FF;
+    --bg-color-light: #436EEF;
+    --bg-color-dark: #060F4D;
+    --text-color-1: #AAEAFF;
+    --text-color-2: #FFFFFF;
+    --dropdown: #F9EEFF;
+    --surface: #000000;
+}
+
+body {
+    display: flex;
+    background-color: var(--bg-color-light);
+    font-family: "Average Sans", sans-serif;
+    color: var(--text-color-2);
+    flex-direction: column;
+    min-height: 100vh;
 }

@@ -16,7 +16,7 @@
 
     /*abstände*/
     --ga-small: 39px;
-    --ga-middle:45px;
+    --ga-medium:45px;
     --ga-large: 58px;
 
     /*schriften*/
@@ -63,39 +63,73 @@ body {
 
 .topnav {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
+    gap: var(--ga-small);
     background: var(--primary);
-    color: var(--text-color-2);
+    color: #000000;
     padding: var(--ga-small) var(--ga-large);
-    border-bottom: 1px solid var(--surface);
     position: sticky;
     top: 0;
     z-index: 100;
     backdrop-filter: blur(4px);
 }
 
-/*Icon + Name: Klasse, damit Logo nicht unterstrichen ist aufgund des Links*/
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+.topnav h3,
+.topnav h5 {
     color: #000000;
-    text-decoration: none;
+}
+        /*Icon + Name: Klasse, damit Logo nicht unterstrichen ist aufgund des Links*/
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #000000;
+        text-decoration: none;
+    }
+
+    .icon {
+        width: 74px;
+        height: 87px;
+        object-fit: contain;
+    }
+
+ul {
+    display: flex;
+    margin-left: auto;
+    list-style: none;
+    gap: var(--ga-medium);
 }
 
-.icon {
-    width: 74px;
-    height: 87px;
-    object-fit: contain;
+ul a {
+    font-family: var(--f-heading);
+    font-size: 36px; /* entspricht der h5-Grösse */
+    text-decoration: none;
+    color: var(--text-color-2);
 }
+
+ul a:hover {
+    color: var(--text-color-1);
+}
+
+ul a.active {
+    font-weight: bold;
+    border-bottom: 2px solid var(--text-color-2);
+}
+
+ul a.active:hover {
+    border-bottom-color: var(--text-color-1);
+}
+
 
 .theme-toggle {
     background: transparent;
-    border: none;
+    border: 0;
     padding: 0;
+}
+
+.theme-toggle img {
     width: 36px;
     height: 36px;
     object-fit: contain;
 }
-

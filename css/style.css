@@ -6,7 +6,7 @@
     font-size: 16px;
 
     /*farben light mode (default)*/
-    --primary: #F3F6FF;
+    --primary: #F2D8FF;
     --bg-color-light: #F3F6FF;
     --bg-color-dark: #1D699D;
     --text-color-1: #060F4D;
@@ -15,14 +15,16 @@
     --surface: #FFFFFF;
 
     /*abstände*/
-    --space-title-text: 36px;
-    --space-elements: 58px;
+    --ga-small: 39px;
+    --ga-middle:45px;
+    --ga-large: 58px;
 
     /*schriften*/
     --f-heading: "VT323", monospace;
     --f-paragraph: "Average Sans", sans-serif;
 
 }
+
 h1, h2, h3, h4, h5 {
     font-family: var(--f-heading); /* gemeinsame Schriftart */
 }
@@ -42,7 +44,6 @@ h1, h2, h3, h4, h5 {
 }
 
 [data-theme="dark"] {
-    --primary: #F3F6FF;
     --bg-color-light: #436EEF;
     --bg-color-dark: #060F4D;
     --text-color-1: #AAEAFF;
@@ -59,3 +60,42 @@ body {
     flex-direction: column;
     min-height: 100vh;
 }
+
+.topnav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--primary);
+    color: var(--text-color-2);
+    padding: var(--ga-small) var(--ga-large);
+    border-bottom: 1px solid var(--surface);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(4px);
+}
+
+/*Icon + Name: Klasse, damit Logo nicht unterstrichen ist aufgund des Links*/
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.icon {
+    width: 74px;
+    height: 87px;
+    object-fit: contain;
+}
+
+.theme-toggle {
+    background: transparent;
+    border: none;
+    padding: 0;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+

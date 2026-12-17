@@ -101,25 +101,25 @@ ul {
     gap: var(--ga-medium);
 }
 
-ul a {
+    a {
     font-family: var(--f-heading);
-    font-size: 36px; /* entspricht der h5-Grösse */
+    font-size: 36px;
     text-decoration: none;
     color: var(--text-color-2);
-}
+    }
 
-ul a:hover {
+    a:hover {
     color: var(--text-color-1);
-}
+    }
 
-ul a.active {
+    a.active {
     font-weight: bold;
     border-bottom: 2px solid var(--text-color-2);
-}
+    }
 
-ul a.active:hover {
+    a.active:hover {
     border-bottom-color: var(--text-color-1);
-}
+    }
 
 
 .theme-toggle {
@@ -132,4 +132,43 @@ ul a.active:hover {
     width: 36px;
     height: 36px;
     object-fit: contain;
+}
+
+.hero {
+    text-align: center;
+}
+
+.controller {
+    position: relative;
+    width: 847px;
+    max-width: 100%;
+    margin: var(--ga-small) auto;
+}
+
+.controller-image {
+    width: 100%;
+    height: auto;
+}
+
+.buttons {
+    position: absolute;
+    top: 22%;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+.buttons img {
+    width: 240px;
+    height: auto;
+}
+
+.discover {
+    position: absolute;
+    bottom: 5%;
+    left: 0;
+    right: 0;
+    text-align: center;
 }

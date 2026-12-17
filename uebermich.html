@@ -2,22 +2,26 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Über mich</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ueber mich</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
-    <nav>
-        <div>
-            <img src="img/logo.png" alt="Logo Gaming-Controller schwarz">
+    <nav class="topnav">
+        <a href="index.html" class="logo">
+            <img class="icon" src="img/logo.png" alt="Gaming-Controller">
             <h3>Shanina Widmer</h3>
-        </div>
-        <ul>
+        </a>
+
+        <ul class="ul">
             <li><a href="index.html">Startseite</a></li>
-            <li><a href="uebermich.html">Über mich</a></li>
+            <li><a href="uebermich.html" class="active">Über mich</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
-        <button>
-            <img src="img/light_dark_mode.png" alt="light-dark-mode">
+
+        <button class="theme-toggle" type="button" aria-label="Darstellung umschalten">
+            <img src="img/light_dark_mode.png" alt="">
         </button>
     </nav>
 </header>

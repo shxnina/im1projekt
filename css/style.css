@@ -139,7 +139,7 @@ ul {
 }
 
 .controller {
-    position: relative;
+    position: relative; /* verkleinert sich im Verhältnis */
     width: 847px;
     max-width: 100%;
     margin: var(--ga-small) auto;
@@ -151,7 +151,7 @@ ul {
 }
 
 .buttons {
-    position: absolute;
+    position: absolute; /* bleiben immer gleich */
     top: 22%;
     left: 0;
     right: 0;
@@ -171,4 +171,76 @@ ul {
     left: 0;
     right: 0;
     text-align: center;
+}
+
+main {
+    flex: 1;
+    padding: var(--ga-large);
+}
+
+#wochenendbegleiter img {
+    display: block;
+    width: 785px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--ga-medium);
+}
+
+.card {
+    width: 400px;
+    height: 581px;
+    max-width: 100%;
+    box-sizing: border-box;
+    background-color: var(--bg-color-dark);
+    padding: 10px;
+    box-shadow: 0 4px 6px #000000;
+    transition: transform 0.3s ease;
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    height: 100%;
+    box-sizing: border-box;
+    background-color: var(--surface);
+    border-radius: 40px;
+    padding: 22px 18px 19px;
+    text-align: left;
+}
+
+.card h4 {
+    margin: 0 0 17px;
+    min-height: 95px;
+    line-height: 1;
+}
+
+.card p {
+    margin: 0;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 344 / 194;
+    object-fit: cover;
+    margin-top: auto;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+[data-theme="dark"] .card {
+    background-color: #FFFFFF;
+}
+
+[data-theme="dark"] .card-content {
+    background-color: #000000;
 }

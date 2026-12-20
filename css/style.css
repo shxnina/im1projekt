@@ -150,7 +150,7 @@ ul {
     height: auto;
 }
 
-.buttons {
+.controller-buttons {
     position: absolute; /* bleiben immer gleich */
     top: 22%;
     left: 0;
@@ -160,8 +160,39 @@ ul {
     gap: 90px;
 }
 
-.buttons img {
+.controller-buttons a {
+    transition: transform 0.3s ease;
+}
+
+.controller-buttons a:hover {
+    transform: scale(1.05);
+}
+
+.controller-buttons img {
     width: 240px;
+    height: auto;
+    filter: drop-shadow(0 4px 6px #000000);
+}
+
+/* Buttons beim Kontaktformular */
+.kontakt-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    transition: transform 0.3s ease;
+}
+
+.kontakt-button:hover {
+    transform: scale(1.05);
+}
+
+.kontakt-button-nachricht img {
+    width: 436px;
+    height: auto;
+}
+
+.kontakt-button-weitere img {
+    width: 522px;
     height: auto;
 }
 
@@ -243,4 +274,28 @@ main {
 
 [data-theme="dark"] .card-content {
     background-color: #000000;
+}
+
+.pfeil-oben {
+    display: block;
+    width: 52px;
+    margin-left: auto;
+}
+
+.pfeil-oben img {
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    display: flex;
+    background: var(--primary);
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--ga-small) var(--ga-large);
+    margin-top: auto;
+}
+
+footer h5 {
+    color: #000000;
 }

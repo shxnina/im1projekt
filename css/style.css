@@ -15,9 +15,9 @@
     --surface: #FFFFFF;
 
     /*abstände*/
-    --ga-small: 39px;
+    --ga-small: 30px;
     --ga-medium:45px;
-    --ga-large: 58px;
+    --ga-large: 60px;
 
     /*schriften*/
     --f-heading: "VT323", monospace;
@@ -42,6 +42,24 @@ h5 { font-size: 36px; }
 h1, h2, h3, h4, h5 {
     color: var(--text-color-1);
 }
+
+/* Abstände der Überschriften im Main */
+main h1 {
+    margin-bottom: 20px;
+}
+
+main h2 {
+    margin-bottom: 16px;
+}
+
+main h3, main h4 {
+    margin-bottom: 12px;
+}
+
+main h5 {
+    margin-bottom: 8px;
+}
+
 
 [data-theme="dark"] {
     --bg-color-light: #436EEF;
@@ -142,7 +160,7 @@ ul {
     position: relative; /* verkleinert sich im Verhältnis */
     width: 847px;
     max-width: 100%;
-    margin: var(--ga-small) auto;
+    margin: -40px auto var(--ga-small);
 }
 
 .controller-image {
@@ -198,7 +216,7 @@ ul {
 
 .discover {
     position: absolute;
-    bottom: 5%;
+    bottom: 7%; /* Abstand vom unteren Rand (höhere Prozentzahl -> weiter nach oben) */
     left: 0;
     right: 0;
     text-align: center;
@@ -207,6 +225,10 @@ ul {
 main {
     flex: 1;
     padding: var(--ga-large);
+}
+
+#wochenendbegleiter {
+    padding-top: var(--ga-large);
 }
 
 #wochenendbegleiter img {

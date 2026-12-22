@@ -228,13 +228,11 @@ ul {
 
 main {
     flex: 1;
-    padding: var(--ga-large);
+    padding: var(--ga-large) 80px;
 }
 
 #wochenendbegleiter,
 .gaming-for-all {
-    padding-left: 30px;
-    padding-right: 30px;
     box-sizing: border-box;
 }
 
@@ -502,10 +500,6 @@ footer h5 {
     font-size: 24px;
 }
 
-.contact-form-content .button {
-    align-self: center;
-}
-
 [data-theme="dark"] .contact-form {
     border-color: var(--field-bg);
 }
@@ -515,4 +509,33 @@ footer h5 {
     background-color: var(--field-bg);
     color: var(--field-text);
     border: 6px solid var(--primary);
+}
+
+.contact-form-content .button {
+    align-self: center;
+    width: 436px;
+    height: 110px;
+    background-color: var(--bg-color-dark);
+    border: 8px solid var(--text-color-1);
+    border-radius: 20px;
+    color: var(--field-bg);
+    font-family: var(--f-heading);
+    font-size: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: var(--ga-large) auto 0;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+.contact-form-content .button-img {
+    width: 54px;
+    height: 54px;
+}
+
+[data-theme="dark"] .contact-form-content .button {
+    border-color: var(--text-color-2);
+    background-color: var(--bg-color-light);
 }

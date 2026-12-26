@@ -562,3 +562,35 @@ footer h5 {
     border-color: var(--text-color-2);
     background-color: var(--bg-color-light);
 }
+
+.impressum {
+    margin: var(--ga-large) auto 0;
+}
+
+.impressum-content {
+    margin: var(--ga-medium) auto 0;
+}
+
+.impressum-content-a {
+    text-decoration: underline;
+    font: var(--f-paragraph);
+}
+
+p, .impressum-content-list {
+    font-family: var(--f-paragraph);
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+.impressum-content-list {
+    display: flex;
+    flex-direction: column;
+    list-style-type: disc;
+    gap: 5px;
+    padding-left: 32px;
+    margin-bottom: 25px;
+}
+
+.impressum-legal {
+    margin: var(--ga-small) auto 0;
+}

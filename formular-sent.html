@@ -9,12 +9,18 @@
 <body>
 <header>
     <nav class="topnav" id="topnav">
+        <button class="menu-toggle" type="button"
+                aria-label="Menü öffnen"
+                aria-expanded="false"
+                aria-controls="mobile-menu">
+            <img src="img/burger-menu.svg" alt="Menü-Symbol">
+        </button>
         <a href="index.html" class="logo">
             <img class="icon" src="img/logo.png" alt="Gaming-Controller">
             <h3>Shanina Widmer</h3>
         </a>
 
-        <ul class="ul">
+        <ul class="ul" id="mobile-menu">
             <li><a href="index.html">Startseite</a></li>
             <li><a href="uebermich.html">Über mich</a></li>
             <li><a href="kontakt.html" class="active">Kontakt</a></li>
@@ -25,6 +31,7 @@
         </button>
     </nav>
 </header>
+
 <main class="hero">
     <h1>Vielen Dank!</h1>
     <p>Ich habe deine Nachricht erhalten und danke dir herzlich dafür.</p>

@@ -18,35 +18,42 @@
 
     /*abstände*/
     --ga-small: 30px;
-    --ga-medium:45px;
+    --ga-medium: 45px;
     --ga-large: 60px;
+    --page-padding: 80px;
 
-    /*schriften*/
+    /*schriftarten*/
     --f-heading: "VT323", monospace;
     --f-paragraph: "Average Sans", sans-serif;
 
+    /*schriftgrössen*/
+    --fs-h1: 150px;
+    --fs-h2: 96px;
+    --fs-h3: 55px;
+    --fs-h4: 48px;
+    --fs-h5: 36px;
+    --fs-paragraph: 24px;
+
+    /*absatzformatierung*/
+    --font-paragraph: var(--fs-paragraph)/1.5 var(--f-paragraph);
 }
 
 h1, h2, h3, h4, h5 {
-    font-family: var(--f-heading); /* gemeinsame Schriftart */
-}
-
-p {
-    font-family: var(--f-paragraph);
-    font-size: 24px;
-    line-height: 1.5;
-}
-
-h1 { font-size: 150px; } /* individuelle Schriftgrösse */
-h2 { font-size: 96px; }
-h3 { font-size: 55px; }
-h4 { font-size: 48px; }
-h5 { font-size: 36px; }
-h1, h2, h3, h4, h5 {
+    font-family: var(--f-heading);
     color: var(--text-color-1);
 }
 
-/* Abstände der Überschriften im Main  */
+p {
+    font: var(--font-paragraph);
+}
+
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); }
+h4 { font-size: var(--fs-h4); }
+h5 { font-size: var(--fs-h5); }
+
+/* Abstände der Überschriften im Main */
 
 main h1 {
     margin-bottom: 20px;
@@ -64,7 +71,6 @@ main h5 {
     margin-bottom: 8px;
 }
 
-
 [data-theme="dark"] {
     --bg-color-light: #436EEF;
     --bg-color-dark: #060F4D;
@@ -77,16 +83,22 @@ main h5 {
 body {
     display: flex;
     background-color: var(--bg-color-light);
-    font-family: "Average Sans", sans-serif;
+    font-family: var(--f-paragraph);
     color: var(--text-color-2);
     flex-direction: column;
     min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 .topnav {
     display: flex;
     justify-content: flex-start;
     align-items: center;
+    flex-wrap: wrap;
     gap: var(--ga-small);
     background: var(--primary);
     color: #000000;
@@ -118,6 +130,7 @@ body {
 
 ul {
     display: flex;
+    flex-wrap: wrap;
     list-style: none;
     margin-left: auto;
     gap: var(--ga-medium);
@@ -125,7 +138,7 @@ ul {
 
     a {
     font-family: var(--f-heading);
-    font-size: 36px;
+    font-size: var(--fs-h5);
     text-decoration: none;
     color: var(--text-color-2);
     }
@@ -143,6 +156,17 @@ ul {
     border-bottom-color: var(--text-color-1);
     }
 
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.menu-toggle img {
+    width: 40px;
+    height: auto;
+}
 
 .theme-toggle {
     background: transparent;
@@ -179,11 +203,12 @@ ul {
     right: 0;
     display: flex;
     justify-content: center;
-    gap: 90px;
+    gap: 10%;
 }
 
 .controller-buttons a {
     transition: transform 0.3s ease;
+    width: 28%;
 }
 
 .controller-buttons a:hover {
@@ -191,7 +216,7 @@ ul {
 }
 
 .controller-buttons img {
-    width: 240px;
+    width: 100%;
     height: auto;
     filter: drop-shadow(0 4px 6px #000000);
 }
@@ -228,7 +253,7 @@ ul {
 
 main {
     flex: 1;
-    padding: var(--ga-large) 80px;
+    padding: var(--ga-large) var(--page-padding);
 }
 
 #wochenendbegleiter,
@@ -253,7 +278,7 @@ main {
 
 .card {
     width: 400px;
-    height: 581px;
+    min-height: 581px;
     max-width: 100%;
     box-sizing: border-box;
     background-color: var(--bg-color-dark);
@@ -286,7 +311,7 @@ main {
 
 .card img {
     width: 100%;
-    aspect-ratio: 344 / 194;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     margin-top: auto;
 }
@@ -354,7 +379,6 @@ footer h5 {
     align-items: start;
     gap: 14px;
     height: 100%;
-
 }
 
 .about-content h2 {
@@ -405,12 +429,8 @@ footer h5 {
     border-color: var(--bg-color-light);
 }
 
-[data-theme="dark"] .gaming-for-all-img {
-    border-color: var(--bg-color-light);
-}
-
 .contact {
-    height: 349px;
+    min-height: 349px;
     width: 1365px;
     max-width: 100%;
     background-color: var(--surface);
@@ -439,6 +459,7 @@ footer h5 {
     color: #000000;
     height: 63px;
     width: 472px;
+    max-width: 100%;
     border-radius: 15px;
     text-decoration: underline;
     display: flex;
@@ -447,8 +468,8 @@ footer h5 {
 }
 
 .contact-form {
-    width: 1256px;
-    height: 1424px;
+    min-height: 1424px;
+    max-width: 100%;
     background-color: var(--surface);
     border: 1px solid #000000;
     border-radius: 40px;
@@ -476,7 +497,7 @@ footer h5 {
 
 .contact-field label {
     font-family: var(--f-heading);
-    font-size: 55px;
+    font-size: var(--fs-h3);
     color: var(--text-color-1);
 }
 
@@ -497,7 +518,7 @@ footer h5 {
     width: 100%;
     box-sizing: border-box;
     font-family: var(--f-paragraph);
-    font-size: 24px;
+    font-size: var(--fs-paragraph);
 }
 
 [data-theme="dark"] .contact-form {
@@ -513,14 +534,15 @@ footer h5 {
 
 .contact-form-content .button {
     align-self: center;
-    width: 436px;
     height: 110px;
+    width: 436px;
+    max-width: 100%;
     background-color: var(--bg-color-dark);
     border: 8px solid var(--text-color-1);
     border-radius: 20px;
     color: var(--field-bg);
     font-family: var(--f-heading);
-    font-size: 48px;
+    font-size: var(--fs-h4);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -542,14 +564,15 @@ footer h5 {
 
 .formular-sent-button {
     align-self: center;
-    width: 522px;
     height: 110px;
+    width: 522px;
+    max-width: 100%;
     background-color: var(--bg-color-dark);
     border: 8px solid var(--text-color-1);
     border-radius: 20px;
     color: var(--field-bg);
     font-family: var(--f-heading);
-    font-size: 48px;
+    font-size: var(--fs-h4);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -573,16 +596,11 @@ footer h5 {
 
 .impressum-content-a {
     text-decoration: underline;
-    font: var(--f-paragraph);
-}
-
-p, .impressum-content-list {
-    font-family: var(--f-paragraph);
-    font-size: 24px;
-    line-height: 1.5;
+    font: var(--font-paragraph);
 }
 
 .impressum-content-list {
+    font: var(--font-paragraph);
     display: flex;
     flex-direction: column;
     list-style-type: disc;
@@ -593,4 +611,143 @@ p, .impressum-content-list {
 
 .impressum-legal {
     margin: var(--ga-small) auto 0;
+}
+
+@media (max-width: 640px) {
+    :root {
+        /*abstände*/
+        --ga-large: 20px;
+        --ga-medium: 12px;
+        --ga-small: 6px;
+        --page-padding: 16px;
+
+        /*schriftgrössen*/
+        --fs-h1: 45px;
+        --fs-h2: 32px;
+        --fs-h3: 28px;
+        --fs-h4: 24px;
+        --fs-h5: 20px;
+        --fs-paragraph: 16px;
+    }
+
+    /* Mobile Navigation */
+    .topnav {
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        padding: 80px 32px 24px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .logo {
+        gap: 8px;
+    }
+
+    .topnav .logo h3 {
+        white-space: nowrap;
+    }
+
+    .icon {
+        width: 40px;
+        height: auto;
+    }
+
+    .theme-toggle img {
+        width: 22px;
+        height: auto;
+    }
+
+    /* Dropdown-Menü */
+    .topnav .ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 305px;
+        max-width: 100%;
+        min-height: 168px;
+        background-color: var(--dropdown);
+        flex-direction: column;
+        gap: var(--ga-large);
+        padding: 24px 32px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .topnav.menu-open .ul {
+        display: flex;
+    }
+
+    .topnav .ul a {
+        color: #000000;
+    }
+
+    .topnav .ul a.active {
+        border-bottom-color: #000000;
+    }
+
+    /* Anordnung */
+    .about-content,
+    .gaming-for-all-content {
+        flex-direction: column;
+    }
+
+    /* Bilder */
+    .about-content img,
+    .gaming-for-all-img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .gaming-for-all-img {
+        margin-right: 0; /* Desktop-Abstand entfernen, um mobil Platz zu sparen */
+    }
+
+    /* Desktop-Mindesthöhen aufheben */
+    .about, .contact, .contact-form {
+        min-height: 0;
+    }
+
+    /* Über mich */
+    .about {
+        padding: 16px;
+        border-radius: 30px;
+    }
+
+    /* Controller */
+    .controller {
+        margin: -15px auto var(--ga-small);
+    }
+
+    /* Spielekarten */
+    .card {
+        width: 267px;
+        min-height: 333px;
+        display: flex;
+    }
+
+    .card-content {
+        flex: 1;
+        height: auto;
+        border-radius: 20px;
+        padding: 20px 10px 16px;
+    }
+
+    .card h4 {
+        min-height: 0;
+        margin-bottom: 24px;
+    }
+
+    /* Kontaktformular */
+    .contact-content, .contact-form {
+        padding: 16px;
+    }
+
+    .contact-form-content .button,
+    .formular-sent-button {
+        height: auto;
+        padding: 12px;
+    }
 }

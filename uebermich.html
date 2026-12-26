@@ -9,12 +9,18 @@
 <body>
 <header>
     <nav class="topnav" id="topnav">
+        <button class="menu-toggle" type="button"
+                aria-label="Menü öffnen"
+                aria-expanded="false"
+                aria-controls="mobile-menu">
+            <img src="img/burger-menu.svg" alt="Menü-Symbol">
+        </button>
         <a href="index.html" class="logo">
             <img class="icon" src="img/logo.png" alt="Gaming-Controller">
             <h3>Shanina Widmer</h3>
         </a>
 
-        <ul class="ul">
+        <ul class="ul" id="mobile-menu">
             <li><a href="index.html">Startseite</a></li>
             <li><a href="uebermich.html" class="active">Über mich</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
@@ -31,7 +37,8 @@
 
     <section class="about">
         <div class="about-content">
-                <img src="img/shanina_vorne.png" alt="Portrait Bild Shanina frontal">
+            <img src="img/shanina_vorne.png" alt="Portrait Bild Shanina frontal">
+
             <div>
                 <h2>Hallo,<br>ich bin Shanina</h2>
                 <p>Ich bin Shanina Widmer, 23 Jahre alt und wohne in Dotzigen –<br>in der Nähe von Biel.</p>
@@ -42,6 +49,7 @@
             </div>
         </div>
     </section>
+
     <section class="gaming-for-all">
         <h2>Gamen können alle</h2>
         <div class="gaming-for-all-content">

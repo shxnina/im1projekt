@@ -539,3 +539,26 @@ footer h5 {
     border-color: var(--text-color-2);
     background-color: var(--bg-color-light);
 }
+
+.formular-sent-button {
+    align-self: center;
+    width: 522px;
+    height: 110px;
+    background-color: var(--bg-color-dark);
+    border: 8px solid var(--text-color-1);
+    border-radius: 20px;
+    color: var(--field-bg);
+    font-family: var(--f-heading);
+    font-size: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: var(--ga-large) auto 0;
+    padding: 20px 20px;
+    box-sizing: border-box;
+}
+
+[data-theme="dark"] .formular-sent-button {
+    border-color: var(--text-color-2);
+    background-color: var(--bg-color-light);
+}

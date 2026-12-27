@@ -14,4 +14,23 @@ menuToggle.addEventListener("click", function () {
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Menü öffnen");
     }
+
+});
+
+const themeToggle = document.querySelector(".theme-toggle");
+const html = document.documentElement;
+
+let theme = localStorage.getItem("theme") || "light";
+
+html.setAttribute("data-theme", theme);
+
+themeToggle.addEventListener("click", function () {
+    if (theme === "light") {
+        theme = "dark";
+    } else {
+        theme = "light";
+    }
+
+    html.setAttribute("data-theme", theme);
+    localStorage.setItem("theme", theme);
 });

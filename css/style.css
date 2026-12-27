@@ -89,6 +89,10 @@ body {
     min-height: 100vh;
 }
 
+[data-theme="dark"] body {
+    background-color: var(--bg-color-dark);
+}
+
 img {
     max-width: 100%;
     height: auto;
@@ -101,7 +105,8 @@ img {
     flex-wrap: wrap;
     gap: var(--ga-small);
     background: var(--primary);
-    color: #000000;
+    --text-color-1: #060F4D;
+    --text-color-2: #000000;
     padding: var(--ga-small) var(--ga-large);
     position: sticky;
     top: 0;
@@ -109,10 +114,16 @@ img {
     backdrop-filter: blur(4px);
 }
 
-.topnav h3,
-.topnav h5 {
-    color: #000000;
+[data-theme="dark"] .topnav,
+[data-theme="dark"] footer {
+    --text-color-1: var(--bg-color-dark);
+    --text-color-2: var(--field-text);
 }
+
+.topnav h3 {
+    color: var(--text-color-2);
+}
+
         /*Icon + Name: Klasse, damit Logo nicht unterstrichen ist aufgund des Links*/
     .logo {
         display: flex;
@@ -149,7 +160,8 @@ ul {
 
     a.active {
     font-weight: bold;
-    border-bottom: 2px solid var(--text-color-2);
+    color: var(--text-color-1);
+    border-bottom: 2px solid var(--text-color-1);
     }
 
     a.active:hover {
@@ -223,28 +235,6 @@ ul {
     filter: drop-shadow(0 4px 6px #000000);
 }
 
-/* Buttons beim Kontaktformular */
-.kontakt-button {
-    background: transparent;
-    border: none;
-    padding: 0;
-    transition: transform 0.3s ease;
-}
-
-.kontakt-button:hover {
-    transform: scale(1.05);
-}
-
-.kontakt-button-nachricht img {
-    width: 436px;
-    height: auto;
-}
-
-.kontakt-button-weitere img {
-    width: 522px;
-    height: auto;
-}
-
 .discover {
     position: absolute;
     bottom: 7%; /* Abstand vom unteren Rand (höhere Prozentzahl -> weiter nach oben) */
@@ -256,6 +246,10 @@ ul {
 .discover img {
     width: 460px;
     height: auto;
+}
+
+[data-theme="dark"] .discover img {
+    content: url("../img/mehr entdecken_dark-mode.svg");
 }
 
 main {
@@ -342,9 +336,8 @@ main {
     margin-top: var(--ga-large);
 }
 
-.pfeil-oben img {
-    width: 100%;
-    height: auto;
+[data-theme="dark"] .pfeil-oben {
+    content: url("../img/pfeil_darkmode.svg");
 }
 
 footer {
@@ -356,8 +349,9 @@ footer {
     margin-top: auto;
 }
 
-footer h5 {
-    color: #000000;
+footer h5,
+footer a {
+    color: var(--text-color-2);
 }
 
 /* Ueber mich Seite */
@@ -785,12 +779,6 @@ footer h5 {
     /* Kontaktformular */
     .contact-content, .contact-form {
         padding: 16px;
-    }
-
-    .contact-form-content .button,
-    .formular-sent-button {
-        height: auto;
-        padding: 12px;
     }
 
     /* E-Mail-Button */

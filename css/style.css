@@ -165,7 +165,9 @@ ul {
 
 .menu-toggle img {
     width: 40px;
-    height: auto;
+    height: 30px;
+    object-fit: contain;
+    display: block;
 }
 
 .theme-toggle {
@@ -249,6 +251,11 @@ ul {
     left: 0;
     right: 0;
     text-align: center;
+}
+
+.discover img {
+    width: 460px;
+    height: auto;
 }
 
 main {
@@ -395,6 +402,10 @@ footer h5 {
     height: auto;
     flex-shrink: 0;
     align-self: flex-end;
+}
+
+.portrait-mobile {
+    display: none;
 }
 
 .gaming-for-all {
@@ -616,10 +627,10 @@ footer h5 {
 @media (max-width: 640px) {
     :root {
         /*abstände*/
-        --ga-large: 20px;
-        --ga-medium: 12px;
-        --ga-small: 6px;
-        --page-padding: 16px;
+        --ga-large: 60px;
+        --ga-medium: 30px;
+        --ga-small: 15px;
+        --page-padding: 20px;
 
         /*schriftgrössen*/
         --fs-h1: 45px;
@@ -670,8 +681,9 @@ footer h5 {
         min-height: 168px;
         background-color: var(--dropdown);
         flex-direction: column;
-        gap: var(--ga-large);
-        padding: 24px 32px;
+        justify-content: center;
+        gap: 25px;
+        padding: 31px 39px;
         margin: 0;
         box-sizing: border-box;
     }
@@ -688,37 +700,67 @@ footer h5 {
         border-bottom-color: #000000;
     }
 
+    main {
+        padding: var(--ga-large) var(--page-padding);
+    }
+
+    /* Desktop-Mindesthöhen aufheben */
+    .about,
+    .contact,
+    .contact-form {
+        min-height: 0;
+    }
+
     /* Anordnung */
     .about-content,
     .gaming-for-all-content {
         flex-direction: column;
     }
 
-    /* Bilder */
-    .about-content img,
+    /* Über mich */
+    .about {
+        padding: 0;
+        border-radius: 40px;
+    }
+
+    .about-content {
+        padding: 30px 15px;
+    }
+
+    .about-text {
+        width: 100%;
+        text-align: left;
+    }
+
+    /* Porträt */
+    .portrait-desktop {
+        display: none;
+    }
+
+    .about-content .portrait-mobile {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        padding: 0 19px;
+        box-sizing: border-box;
+        margin: -30px auto 15px;
+    }
+
+    /* Gamen können alle */
     .gaming-for-all-img {
         width: 100%;
         max-width: 100%;
-    }
-
-    .gaming-for-all-img {
-        margin-right: 0; /* Desktop-Abstand entfernen, um mobil Platz zu sparen */
-    }
-
-    /* Desktop-Mindesthöhen aufheben */
-    .about, .contact, .contact-form {
-        min-height: 0;
-    }
-
-    /* Über mich */
-    .about {
-        padding: 16px;
-        border-radius: 30px;
+        margin-right: 0;
     }
 
     /* Controller */
     .controller {
         margin: -15px auto var(--ga-small);
+    }
+
+    .discover img {
+        width: 250px;
     }
 
     /* Spielekarten */
@@ -750,4 +792,54 @@ footer h5 {
         height: auto;
         padding: 12px;
     }
+
+    /* E-Mail-Button */
+    .contact-a {
+        width: 266px;
+        height: 33px;
+        border-radius: 10px;
+    }
+
+    /* Nachricht senden */
+    .contact-form-content .button {
+        width: auto;
+        height: auto;
+        padding: 11px;
+        border-width: 4px;
+        border-radius: 10px;
+        white-space: nowrap;
+        margin: 15px auto 45px;
+    }
+
+    /* Papierflieger */
+    .contact-form-content .button-img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .formular-sent-button {
+        width: fit-content;
+        height: auto;
+        padding: 11px;
+        border-width: 4px;
+        border-radius: 10px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .pfeil-oben {
+        width: 48px;
+        height: 48px;
+        padding: 4px;
+        box-sizing: border-box;
+        object-fit: contain;
+    }
+
+    .footer {
+        min-height: 108px;
+        padding: 0 44px;
+        align-items: center;
+        box-sizing: border-box;
+    }
+
 }

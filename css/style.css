@@ -198,6 +198,11 @@ ul {
     text-align: center;
 }
 
+.hero-name {
+    display: block;
+    font-size: var(--fs-h3);
+}
+
 .controller {
     position: relative; /* verkleinert sich im Verhältnis */
     width: 847px;
@@ -300,9 +305,9 @@ main {
     text-align: left;
 }
 
-.card h4 {
-    margin: 0 0 17px;
-    min-height: 95px;
+.card h3 {
+    margin: 0 0 12px;
+    min-height: 110px;
     line-height: 1;
 }
 
@@ -567,7 +572,7 @@ footer a {
     background-color: var(--bg-color-light);
 }
 
-.formular-sent-button {
+.new-message-button {
     align-self: center;
     height: 110px;
     width: 522px;
@@ -586,7 +591,7 @@ footer a {
     box-sizing: border-box;
 }
 
-[data-theme="dark"] .formular-sent-button {
+[data-theme="dark"] .new-message-button {
     border-color: var(--text-color-2);
     background-color: var(--bg-color-light);
 }
@@ -771,9 +776,13 @@ footer a {
         padding: 20px 10px 16px;
     }
 
-    .card h4 {
+    .card h3 {
         min-height: 0;
         margin-bottom: 24px;
+    }
+
+    .card p {
+        margin-bottom: 12px;
     }
 
     /* Kontaktformular */
@@ -805,7 +814,7 @@ footer a {
         height: 24px;
     }
 
-    .formular-sent-button {
+    .new-message-button {
         width: fit-content;
         height: auto;
         padding: 11px;
